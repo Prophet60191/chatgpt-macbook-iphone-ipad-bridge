@@ -1,0 +1,18 @@
+{
+  "name": "chatgpt-macbook-iphone-ipad-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Owner-authorized, local MacBook, iPhone and iPad automation research prototype",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "status": "node pilot.mjs status",
+    "inventory": "node pilot.mjs inventory",
+    "check:public": "node scripts/check-public-tree.mjs"
+  },
+  "devDependencies": {
+    "appium": "4.1.0",
+    "appium-xcuitest-driver": "13.17.2"
+  }
+}

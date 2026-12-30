@@ -1,0 +1,28 @@
+{
+  "stateDir": "/absolute/path/to/private/ipad-bridge-state",
+  "wdaBundleId": "com.example.ipadbridge.wda",
+  "folderTestLabel": "Example Folder",
+  "inventoryFolderLabels": [
+    "Example Folder"
+  ],
+  "movePlan": {
+    "appLabel": "Example App",
+    "destinationFolderLabel": "Example Folder",
+    "destinationHoldMs": 4500
+  },
+  "extractionPlan": {
+    "appLabel": "Example App",
+    "sourceFolderLabel": "Example Folder",
+    "offsets": [
+      {
+        "x": -400,
+        "y": 0
+      },
+      {
+        "x": -400,
+        "y": 0
+      }
+    ]
+  },
+  "deviceType": "iPad"
+}
